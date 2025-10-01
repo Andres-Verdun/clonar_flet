@@ -1,0 +1,10 @@
+# Ignorar la venv
+.venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de VSCode
+.vscode/
